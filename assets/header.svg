@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Mustafa Altekin, AI Engineer</title>
+<desc id="desc">LLMs, computer vision and MLOps. Taking AI systems from prototype to production. A camera viewfinder draws detection boxes around a person, shelf products and a table.</desc>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.2" fill="#F4EFEA" opacity="0.07"/>
+</pattern>
+<linearGradient id="trail" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#FF6A3D" stop-opacity="0.35"/>
+<stop offset="1" stop-color="#FF6A3D" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#111418" stop-opacity="0"/>
+<stop offset="1" stop-color="#1B2027" stop-opacity="1"/>
+</linearGradient>
+<clipPath id="frame"><rect x="772" y="52" width="356" height="216" rx="6"/></clipPath>
+</defs>
+<style>
+.name{font:700 58px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#F4EFEA}
+.role{font:500 24px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#BDB6AF}
+.tag{font:600 20px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#FF6A3D}
+.meta{font:400 15px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#8E8781}
+.lbl{font:700 12px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:#111418}
+.det{opacity:0;animation:det 7.5s infinite}
+.d2{animation-delay:1.2s}
+.d3{animation-delay:2.4s}
+@keyframes det{0%,6%{opacity:0}12%,72%{opacity:1}82%,100%{opacity:0}}
+.scan{animation:scan 3.75s ease-in-out infinite alternate}
+@keyframes scan{from{transform:translateY(0)}to{transform:translateY(196px)}}
+.cur{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.det{animation:none;opacity:1}.scan,.cur{animation:none}}
+</style>
+<rect width="1200" height="320" rx="18" fill="#111418"/>
+<rect width="1200" height="320" rx="18" fill="url(#dots)"/>
+<rect x="700" width="500" height="320" rx="18" fill="url(#glow)"/>
+<text class="name" x="64" y="138">Mustafa Altekin</text>
+<text class="role" x="66" y="184">AI Engineer · LLMs · Computer Vision · MLOps</text>
+<text class="tag" x="66" y="234">Taking AI systems from prototype to production<tspan class="cur"> _</tspan></text>
+<text class="meta" x="66" y="276">Bursa, Türkiye</text>
+<g clip-path="url(#frame)">
+<rect x="772" y="52" width="356" height="216" fill="#181C22"/>
+<rect x="772" y="232" width="356" height="36" fill="#1E232A"/>
+<g fill="#2C323B">
+<rect x="946" y="68" width="148" height="8" rx="2"/>
+<rect x="946" y="112" width="148" height="8" rx="2"/>
+</g>
+<g fill="#3A414B">
+<rect x="956" y="80" width="28" height="32" rx="3"/>
+<rect x="990" y="86" width="22" height="26" rx="3"/>
+<rect x="1018" y="78" width="30" height="34" rx="3"/>
+<rect x="1054" y="84" width="26" height="28" rx="3"/>
+</g>
+<g fill="#323842">
+<circle cx="836" cy="118" r="17"/>
+<rect x="812" y="138" width="48" height="66" rx="16"/>
+<rect x="818" y="196" width="14" height="44" rx="6"/>
+<rect x="840" y="196" width="14" height="44" rx="6"/>
+</g>
+<g fill="#2E343D">
+<rect x="930" y="182" width="150" height="10" rx="3"/>
+<rect x="944" y="192" width="8" height="44" rx="2"/>
+<rect x="1058" y="192" width="8" height="44" rx="2"/>
+</g>
+<g fill="#434A55">
+<rect x="968" y="170" width="14" height="12" rx="2"/>
+<rect x="1030" y="168" width="12" height="14" rx="2"/>
+</g>
+<g class="scan">
+<rect x="772" y="38" width="356" height="18" fill="url(#trail)" transform="rotate(180 950 47)"/>
+<rect x="772" y="56" width="356" height="2" fill="#FF6A3D" opacity="0.6"/>
+</g>
+</g>
+<g class="det">
+<rect x="802" y="96" width="68" height="148" rx="3" fill="none" stroke="#FF6A3D" stroke-width="3"/>
+<rect x="802" y="78" width="92" height="20" rx="3" fill="#FF6A3D"/>
+<text class="lbl" x="808" y="92">person 0.97</text>
+</g>
+<g class="det d2">
+<rect x="950" y="74" width="136" height="42" rx="3" fill="none" stroke="#FF6A3D" stroke-width="3"/>
+<rect x="950" y="56" width="100" height="20" rx="3" fill="#FF6A3D"/>
+<text class="lbl" x="956" y="70">product 0.91</text>
+</g>
+<g class="det d3">
+<rect x="922" y="160" width="166" height="80" rx="3" fill="none" stroke="#FF6A3D" stroke-width="3"/>
+<rect x="922" y="142" width="84" height="20" rx="3" fill="#FF6A3D"/>
+<text class="lbl" x="928" y="156">table 0.88</text>
+</g>
+<g fill="none" stroke="#F4EFEA" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round">
+<path d="M772 74 V52 H794"/>
+<path d="M1106 52 H1128 V74"/>
+<path d="M772 246 V268 H794"/>
+<path d="M1106 268 H1128 V246"/>
+</g>
+</svg>
